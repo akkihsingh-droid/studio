@@ -83,7 +83,7 @@ function LeftPanel({
       <header className="flex items-center justify-between border-b bg-card p-3">
         {me && <UserAvatar user={me} />}
         <div className="flex items-center gap-2">
-          <h1 className="text-xl font-bold">Connect Now</h1>
+          <h1 className="text-xl font-bold">Chat Now</h1>
         </div>
         <div className="flex items-center gap-1">
           <DropdownMenu>
@@ -313,7 +313,7 @@ export function ChatLayout() {
                 <Send className="h-16 w-16 text-primary" />
               </div>
             </div>
-            <h2 className="text-2xl font-bold">Welcome to Connect Now</h2>
+            <h2 className="text-2xl font-bold">Welcome to Chat Now</h2>
             <p className="max-w-sm text-muted-foreground">
               Select a chat to start messaging. Your conversations are secure
               and private.
