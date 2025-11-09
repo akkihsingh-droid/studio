@@ -3,6 +3,7 @@ import './globals.css';
 import {FirebaseClientProvider} from '@/firebase/providers';
 import {Toaster} from '@/components/ui/toaster';
 import {cn} from '@/lib/utils';
+import {ThemeProvider} from '@/components/theme-provider';
 
 export const metadata: Metadata = {
   title: 'Connect Now',
@@ -25,10 +26,17 @@ export default function RootLayout({
         />
       </head>
       <body className={cn('font-body antialiased')}>
-        <FirebaseClientProvider>
-          {children}
-          <Toaster />
-        </FirebaseClientProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <FirebaseClientProvider>
+            {children}
+            <Toaster />
+          </FirebaseClientProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
